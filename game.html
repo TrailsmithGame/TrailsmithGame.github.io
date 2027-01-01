@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>Пробуждение — Глава 1</title>
+<link rel="stylesheet" href="game.css?v=5">
+</head>
+<body>
+<canvas id="c"></canvas>
+<div id="hud"><div id="hpbar"><i id="hp"></i></div><div id="goal"></div></div>
+<button id="light" hidden aria-label="Фонарь"><svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"><path d="M7 3h10v4l-2 3v11H9V10L7 7zM7 7h10M12 13v2"/></svg><span></span></button>
+<div id="stick" hidden><i></i></div>
+<div id="intro" hidden>
+<div class="title">
+<svg viewBox="0 0 400 120" preserveAspectRatio="none" aria-hidden="true">
+<path d="M14 72C90 52 190 66 262 56S360 50 388 58"/><path d="M30 84C120 70 220 80 372 68"/><path d="M22 60C100 46 170 52 250 44"/>
+</svg>
+<small>ГЛАВА 1</small><h2>ПРОБУЖДЕНИЕ</h2>
+</div>
+</div>
+<div id="box" hidden><h1 id="title"></h1><p id="text"></p><button id="next"></button></div>
+<script src="level.js?v=4"></script>
+<script src="sprites.js?v=4"></script>
+<script src="art.js?v=4"></script>
+<script src="game.js?v=5"></script>
+</body>
+</html>
